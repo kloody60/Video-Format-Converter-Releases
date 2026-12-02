@@ -1,1 +1,6 @@
-{"url":"https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v9.9/VideoFormatConverter.exe?download=1","sha256":"49906d5ff0eb60f84440ecc4540a216c830ce187f5780f745b1ed7e8bfffbc8b","version":"9.9","notes":"تحقق إلزامي من بصمة التحديث ورابط الإصدار، وفحص ملفات المصنّف قبل تشغيلها. يشمل ترتيب الملفات الجديد وإصلاح تحسين AI مع المسارات الطويلة."}
+{
+  "version": "10.0",
+  "sha256": "B29C33906BE89845560D06BC5AB61B643058772B1DE7F426136E67B931FFF53D",
+  "notes": "إصلاح تحويل المسارات الطويلة، وتنظيف مجلدات المصدر الفارغة، وتحسين استجابة الفحص والتمرير في ترتيب الملفات.",
+  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.0/VideoFormatConverter.exe?download=1"
+}
