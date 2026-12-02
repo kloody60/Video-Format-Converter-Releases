@@ -1,6 +1,6 @@
 {
-  "version": "10.1",
-  "sha256": "08C75A35FAB117E7D50F24B01A9E44A7FEE787CDF28CD107241A4E39F3C364FF",
-  "notes": "ترتيب تلقائي للفيديوهات المكتملة أثناء التحميل، وتشغيل فحص التصنيف والبحث عن الأسماء المتكررة بالتوازي.",
-  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.1/VideoFormatConverter.exe?download=1"
+  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.2/VideoFormatConverter.exe?download=1",
+  "version": "10.2",
+  "sha256": "87AFDD7B0F9601F60416AA5CFB50A32ED059CFF9FD22C7E694976B47E75EE889",
+  "notes": "إضافة التراجع عن الترتيب التلقائي للفيديوهات المحمّلة، مع حفظ سجل الاسترجاع بين مرات تشغيل البرنامج."
 }
