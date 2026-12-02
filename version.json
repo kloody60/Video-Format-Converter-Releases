@@ -1,6 +1,6 @@
 {
-  "version": "10.0",
-  "sha256": "B29C33906BE89845560D06BC5AB61B643058772B1DE7F426136E67B931FFF53D",
-  "notes": "إصلاح تحويل المسارات الطويلة، وتنظيف مجلدات المصدر الفارغة، وتحسين استجابة الفحص والتمرير في ترتيب الملفات.",
-  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.0/VideoFormatConverter.exe?download=1"
+  "version": "10.1",
+  "sha256": "08C75A35FAB117E7D50F24B01A9E44A7FEE787CDF28CD107241A4E39F3C364FF",
+  "notes": "ترتيب تلقائي للفيديوهات المكتملة أثناء التحميل، وتشغيل فحص التصنيف والبحث عن الأسماء المتكررة بالتوازي.",
+  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.1/VideoFormatConverter.exe?download=1"
 }
