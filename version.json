@@ -1,6 +1,6 @@
 {
-  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.2/VideoFormatConverter.exe?download=1",
-  "version": "10.2",
-  "sha256": "87AFDD7B0F9601F60416AA5CFB50A32ED059CFF9FD22C7E694976B47E75EE889",
-  "notes": "إضافة التراجع عن الترتيب التلقائي للفيديوهات المحمّلة، مع حفظ سجل الاسترجاع بين مرات تشغيل البرنامج."
+  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.3/VideoFormatConverter.exe?download=1",
+  "version": "10.3",
+  "notes": "واجهة أوسع لترتيب الملفات مع معاينة أكبر وتصميم جديد لتبويبي التصنيف والأسماء المتكررة.",
+  "sha256": "46756ED7AE3F5C7D1DE1B64CCBB97D8E21A0234E1C7716BEC7E1CF6CD90D4E20"
 }
