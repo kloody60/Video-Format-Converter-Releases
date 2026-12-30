@@ -1,6 +1,6 @@
 {
-  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.3/VideoFormatConverter.exe?download=1",
-  "version": "10.3",
-  "notes": "واجهة أوسع لترتيب الملفات مع معاينة أكبر وتصميم جديد لتبويبي التصنيف والأسماء المتكررة.",
-  "sha256": "46756ED7AE3F5C7D1DE1B64CCBB97D8E21A0234E1C7716BEC7E1CF6CD90D4E20"
+  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.4/VideoFormatConverter.exe?download=1",
+  "version": "10.4",
+  "notes": "أداة جديدة لضغط حجم مجموعة فيديوهات مع الحفاظ على الجودة، وإصلاحات للتشغيل التلقائي وقراءة الرام وتحديث البرنامج.",
+  "sha256": "FA2BFEB65FE720F6E2C70704D30D9E2ED94C8E120D35138F8E585BF5923B3C0C"
 }
