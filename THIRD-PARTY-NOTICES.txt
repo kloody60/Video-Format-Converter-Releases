@@ -1,0 +1,31 @@
+Third-party components shipped with Video Format Converter
+==========================================================
+
+FFmpeg
+  Build: 9.0.2 "essentials" by gyan.dev, configured with --enable-gpl --enable-version3
+  License: GNU General Public License version 3 (full text in LICENSE-ffmpeg-GPL-3.0.txt).
+  ffmpeg.exe is an unmodified, separate program. Video Format Converter only starts it as an external process;
+  it is not linked into the application. You may use, study, change and share ffmpeg.exe under the GPL.
+  Source code: https://ffmpeg.org/download.html  (release 9.0.2: https://ffmpeg.org/releases/)
+  Build scripts and configuration: https://www.gyan.dev/ffmpeg/builds/
+  FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+
+yt-dlp (inside the download engine)
+  License: The Unlicense (public domain)
+  Source code: https://github.com/yt-dlp/yt-dlp
+
+Python runtime (inside the download engine)
+  License: Python Software Foundation License Version 2
+  Source code: https://www.python.org/downloads/source/
+
+Real-ESRGAN ncnn Vulkan (downloaded on first use of the upscaler)
+  License: BSD 3-Clause
+  Source code: https://github.com/xinntao/Real-ESRGAN
+
+whisper.cpp (downloaded on first use of the subtitle tool)
+  License: MIT
+  Source code: https://github.com/ggml-org/whisper.cpp
+
+Unicode CLDR country names
+  License: Unicode License v3 (Source/Data/UNICODE-LICENSE.txt)
+  Source: https://github.com/unicode-org/cldr-json
