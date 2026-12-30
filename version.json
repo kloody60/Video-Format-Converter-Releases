@@ -1,6 +1,6 @@
 {
-  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.7/VideoFormatConverter.exe?download=1",
-  "version": "10.7",
-  "notes": "التحديث صار تلقائي. وتحكم بعدد الفيديوهات أثناء الضغط، وإيقاف مؤقت، وعلامة العين لإخفاء الصور.",
-  "sha256": "6E01CF0899B8E89D880268734EF956D079AEF2A2CFDED6243799B9CC9612FBAE"
+  "url": "https://github.com/kloody60/Video-Format-Converter-Releases/releases/download/v10.8/VideoFormatConverter.exe?download=1",
+  "version": "10.8",
+  "notes": "زر الإضافة في ضغط الحجم يفتح نافذة وحدة للفيديوهات والمجلدات مع بعض.",
+  "sha256": "7F4FA99DB552EDB1A35188A76546EFE3333E5C336CF212D4AC1400DDB6437497"
 }
